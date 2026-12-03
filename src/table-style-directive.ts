@@ -229,10 +229,10 @@ class TableStyleDirective extends Directive {
         text-align: var(--table-${tableId}-${field}-cell-text-align, var(--table-${tableId}-${field}-text-align, var(--table-text-align, center)));
         vertical-align: var(--table-${tableId}-${field}-cell-vertical-align, var(--table-${tableId}-${field}-vertical-align, var(--table-vertical-align, middle)));
       }
-      #${tableId} tbody tr:nth-child(even) td, #${tableId} tbody tr:nth-child(even) td:first-child, #${tableId} tbody tr:nth-child(even) td:last-child {
+      #${tableId} tbody tr:nth-child(even) td.${field}, #${tableId} tbody tr:nth-child(even) td.${field}:first-child, #${tableId} tbody tr:nth-child(even) td.${field}:last-child {
         background-color: var(--table-${tableId}-${field}-row-even-background-color, var(--table-${tableId}-row-even-background-color, var(--table-${tableId}-${field}-cell-background-color, var(--table-${tableId}-body-cell-background-color, var(--table-${tableId}-background-color)))));
       }
-      #${tableId} tbody tr:nth-child(odd) td, #${tableId} tbody tr:nth-child(odd) td:first-child, #${tableId} tbody tr:nth-child(odd) td:last-child {
+      #${tableId} tbody tr:nth-child(odd) td.${field}, #${tableId} tbody tr:nth-child(odd) td.${field}:first-child, #${tableId} tbody tr:nth-child(odd) td.${field}:last-child {
         background-color: var(--table-${tableId}-${field}-row-odd-background-color, var(--table-${tableId}-row-odd-background-color, var(--table-${tableId}-${field}-cell-background-color, var(--table-${tableId}-body-cell-background-color, var(--table-${tableId}-background-color)))));
       }`
     ).join('\n')}
